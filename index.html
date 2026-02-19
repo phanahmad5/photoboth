@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Photobooth</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Font modern -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="flash"></div>
+
+<div class="container">
+    <h1>📸 Online Photobooth</h1>
+
+    <div class="preview-area">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="resultCanvas"></canvas>
+    </div>
+
+    <div id="countdown"></div>
+
+    <div class="controls">
+        <button onclick="startSession()">Mulai Foto</button>
+
+        <select id="frameStyle">
+            <option value="classic">Classic</option>
+            <option value="dark">Dark</option>
+            <option value="pastel">Pastel</option>
+            <option value="wedding">Wedding</option>
+            <option value="birthday">Birthday</option>
+        </select>
+    </div>
+
+    <button class="download" onclick="downloadPhoto()">Download Hasil</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
